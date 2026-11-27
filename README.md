@@ -1,4 +1,7 @@
-# @zoxon/eventor
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/readme-header-dark.svg">
+  <img src="brand/readme-header-light.svg" width="520" alt="Eventor: create custom events and register listeners">
+</picture>
 
 An event handling utility that provides a simple API for creating custom events and registering listeners
 
