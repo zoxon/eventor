@@ -48,7 +48,7 @@ On a light square the dot is only 2.1:1. This is an accent, not text, and the E 
 ## Do not
 
 - Do not remove the dot. The dot is the idea of the logo.
-- Do not move the dot out of the pocket, and do not make it bigger. Its radius is 12 units on a 200 grid, and the arms are 24.
+- Do not move the dot out of the pocket, and do not make it bigger. Its radius is 10 units on a 200 grid, and the arms are 20.
 - Do not move the E to the middle of its box. It is placed by eye: half way between the middle of its box and its centre of mass.
 - Do not round the corners of the mark. Sharp corners are part of the shape.
 - Do not add a gradient, a shadow or an outline.

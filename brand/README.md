@@ -49,8 +49,8 @@ The square is the same form as the other zoxon projects (nux, axiom, mater, lui,
 
 **Details:**
 
-- The arms of the E and the gaps between them are equal (24 units on a 200 grid), the E is 100 x 120, and the dot has a radius of 12.
-- The E is placed by eye. The centre of mass of the E and the dot is 6.6 units left of the middle of the E box, so the E is moved 3.3 units to the right.
+- The arms of the E are 20 units on a 200 grid, the gaps between them are 28, the E is 100 x 116, and the dot has a radius of 10. The arms were 24 and the gaps 24 until 2026-11-27. A check of the line weight against the other zoxon logos showed that the E was a dense block, so the arms were thinned and the gaps opened (about 19 percent of the mark box).
+- The E is placed by eye. The centre of mass of the E and the dot is 8.3 units left of the middle of the E box, so the E is moved 4.2 units to the right.
 - A pixel cut of the E for 16, 32 and 48 px: arms and gaps of 2 pixels, a dot of 2 x 2 pixels.
 - The dot is a separate circle, not a hole, in the colour versions. A hole under the dot left a thin dark edge in the social preview.
 

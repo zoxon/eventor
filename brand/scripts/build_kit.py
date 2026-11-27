@@ -5,8 +5,8 @@ Edit the PALETTE block to change a colour, then run: python3 build_kit.py   (wri
 
 The mark is a solid square with an E cut out. The dot in the pocket of the E is a hole too: it is the event that leaves the letter.
 The dot gets its own colour (orange), so the mark has two colours: the square and the dot.
-Optical placement. The centre of mass of the E and the dot is 6.6 units left of the middle of the E box (the spine is heavy). The letter
-stands half way between the two, so it is moved 3.3 units to the right. On the 16 pixel grid it is not moved: a pixel is a whole unit.
+Optical placement. The centre of mass of the E and the dot is 8.3 units left of the middle of the E box (the spine is heavy). The letter
+stands half way between the two, so it is moved 4.2 units to the right. On the 16 pixel grid it is not moved: a pixel is a whole unit.
 """
 from pathlib import Path
 
@@ -43,11 +43,12 @@ def e_letter(x0, y0, s, gap, w, mid):
                (x0 + s, y1 + s), (x0 + s, y2), (x0 + w, y2), (x0 + w, y2 + s), (x0, y2 + s)])
 
 
-# Main cut on a 200 grid, from 40 px up. Arms and gaps are 24, the E is 100 x 120, the dot is 12 in radius.
-SHIFT = 3.3                                             # the optical shift to the right
-EX, EY = 50 + SHIFT, 40
-LETTER = e_letter(EX, EY, 24, 24, 100, 64)
-DOT = (EX + 64 + 16 + 12, EY + 24 + 24 + 12, 12)        # in the pocket, level with the middle arm
+# Main cut on a 200 grid, from 40 px up. The arms are 20, the gaps are 28, the E is 100 x 116, the dot has a radius of 10.
+# (The arms were 24 and the gaps 24 until 2026-11-27: the weight check against the other zoxon logos showed that the E was a dense block.)
+SHIFT = 4.2                                             # the optical shift to the right
+EX, EY = 50 + SHIFT, 42
+LETTER = e_letter(EX, EY, 20, 28, 100, 64)
+DOT = (EX + 64 + 14 + 10, EY + 20 + 28 + 10, 10)        # in the pocket, level with the middle arm
 MAIN = rect(0, 0, 200, 200) + LETTER + circle(*DOT)     # the E and the dot are holes (even-odd): the one-colour versions
 BASE = rect(0, 0, 200, 200) + LETTER                    # the square with the E only: the colour versions draw the dot on top
 
